@@ -134,7 +134,7 @@ const EducationCard = ({ education }) => {
             <Top>
                 <Image src={education.img} />
                 <Body>
-                    <Name>{education.school}</Name>
+                    <Name>{education.college || education.school}</Name>
                     <Degree>{education.degree}</Degree>
                     <Date>{education.date}</Date>
                 </Body>

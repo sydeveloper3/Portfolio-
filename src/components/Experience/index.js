@@ -71,23 +71,22 @@ const TimelineSection = styled.div`
   gap: 12px;
 `;
 
-const index = () => {
+const Experience = () => {
   return (
     <Container id="experience">
       <Wrapper>
-        <Title>Experience</Title>
+        <Title style={{ fontFamily: 'Outfit, sans-serif' }}>Work & Internship Experience</Title>
         <Desc>
-          My work experience as a software engineer and working on different
-          companies and projects.
+          A timeline of my hands-on software engineering roles across startups, open-source projects, and technical organizations.
         </Desc>
         <TimelineSection>
           <Timeline>
             {experiences.map((experience, index) => (
-              <TimelineItem>
+              <TimelineItem key={experience.id || index}>
                 <TimelineSeparator>
                   <TimelineDot variant="outlined" color="secondary" />
                   {index !== experiences.length - 1 && (
-                    <TimelineConnector style={{ background: "#854CE6" }} />
+                    <TimelineConnector style={{ background: "#6366F1" }} />
                   )}
                 </TimelineSeparator>
                 <TimelineContent sx={{ py: "12px", px: 2 }}>
@@ -102,4 +101,4 @@ const index = () => {
   );
 };
 
-export default index;
+export default Experience;

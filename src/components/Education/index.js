@@ -74,26 +74,25 @@ const TimelineSection = styled.div`
   }
 `;
 
-const index = () => {
+const Education = () => {
   return (
     <Container id="education">
       <Wrapper>
-        <Title>Education</Title>
+        <Title style={{ fontFamily: 'Outfit, sans-serif' }}>Education & Academic Background</Title>
         <Desc>
-          My education has been a journey of self-discovery and growth. My
-          educational details are as follows.
+          Master of Computer Applications (MCA) candidate focusing on computer science fundamentals, system design, and software engineering principles.
         </Desc>
         <TimelineSection>
           <Timeline>
-            {education.map((education, index) => (
-              <TimelineItem>
+            {education.map((eduItem, index) => (
+              <TimelineItem key={eduItem.id || index}>
                 <TimelineContent sx={{ py: "12px", px: 2 }}>
-                  <EducationCard education={education} />
+                  <EducationCard education={eduItem} />
                 </TimelineContent>
                 <TimelineSeparator>
                   <TimelineDot variant="outlined" color="secondary" />
-                  {index !== experiences.length && (
-                    <TimelineConnector style={{ background: "#854CE6" }} />
+                  {index !== education.length - 1 && (
+                    <TimelineConnector style={{ background: "#6366F1" }} />
                   )}
                 </TimelineSeparator>
               </TimelineItem>
@@ -105,4 +104,4 @@ const index = () => {
   );
 };
 
-export default index;
+export default Education;

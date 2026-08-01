@@ -79,6 +79,7 @@ export const HeroRightContainer = styled.div`
   display: flex;
   order: 2;
   justify-content: end;
+  align-items: center;
   gap: 12px;
   @media (max-width: 960px) {
     order: 1;
@@ -116,14 +117,14 @@ export const Title = styled.div`
   font-weight: 700;
   font-size: 50px;
   color: ${({ theme }) => theme.text_primary};
-  line-height: 68px;
+  line-height: 64px;
   @media (max-width: 960px) {
     text-align: center;
   }
 
   @media (max-width: 640px) {
-    font-size: 40px;
-    line-height: 48px;
+    font-size: 38px;
+    line-height: 46px;
     margin-bottom: 8px;
   }
 `;
@@ -132,16 +133,21 @@ export const TextLoop = styled.div`
   font-weight: 600;
   font-size: 32px;
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
   color: ${({ theme }) => theme.text_primary};
-  line-height: 68px;
+  line-height: 48px;
+  margin-top: 8px;
+  margin-bottom: 12px;
   @media (max-width: 960px) {
     text-align: center;
+    justify-content: center;
   }
   @media (max-width: 640px) {
     font-size: 22px;
-    line-height: 48px;
-    margin-bottom: 16px;
+    line-height: 38px;
+    margin-bottom: 14px;
   }
 `;
 

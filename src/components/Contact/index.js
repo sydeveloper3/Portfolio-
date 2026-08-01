@@ -11,8 +11,10 @@ const Container = styled.div`
   position: relative;
   z-index: 1;
   align-items: center;
+  width: 100%;
+  padding: 40px 0px 80px 0px;
   @media (max-width: 960px) {
-    padding: 0px;
+    padding: 20px 0px 60px 0px;
   }
 `;
 
@@ -132,42 +134,68 @@ const ContactButton = styled.input`
 `;
 
 const Contact = () => {
-  //hooks
   const [open, setOpen] = React.useState(false);
+  const [snackbarMessage, setSnackbarMessage] = React.useState("Message sent successfully!");
   const form = useRef();
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // emailjs.sendForm('service_tox7kqs', 'template_nv7k7mj', form.current, 'SybVGsYS52j2TfLbi')
-    //   .then((result) => {
-    //     setOpen(true);
-    //     form.current.reset();
-    //   }, (error) => {
-    //     console.log(error.text);
-    //   });
+    
+    // Attempt EmailJS send if service configured, or trigger mailto fallback
+    emailjs
+      .sendForm(
+        "service_portfolio", // Replace with your EmailJS Service ID
+        "template_portfolio", // Replace with your EmailJS Template ID
+        form.current,
+        "YOUR_PUBLIC_KEY" // Replace with your EmailJS Public Key
+      )
+      .then(
+        () => {
+          setSnackbarMessage("Message sent successfully! I will reply to your email soon.");
+          setOpen(true);
+          form.current.reset();
+        },
+        (error) => {
+          // Fallback to mailto link if EmailJS keys are not configured yet
+          const formData = new FormData(form.current);
+          const email = formData.get("from_email");
+          const name = formData.get("from_name");
+          const subject = formData.get("subject");
+          const message = formData.get("message");
+          
+          window.location.href = `mailto:sydeveloper007@gmail.com?subject=${encodeURIComponent(
+            subject || "Portfolio Inquiry from " + name
+          )}&body=${encodeURIComponent(
+            `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
+          )}`;
+
+          setSnackbarMessage("Opening your email client to send message to sydeveloper007@gmail.com!");
+          setOpen(true);
+          form.current.reset();
+        }
+      );
   };
 
   return (
-    <Container>
+    <Container id="contact">
       <Wrapper>
-        <Title>Contact</Title>
+        <Title style={{ fontFamily: 'Outfit, sans-serif' }}>Get In Touch</Title>
         <Desc>
-          Feel free to reach out to me for any questions or opportunities!
+          I am currently open to full-time engineering roles, backend/full-stack opportunities, and technical collaborations. Feel free to reach out!
         </Desc>
         <ContactForm ref={form} onSubmit={handleSubmit}>
-          <ContactTitle>Email Me 🚀</ContactTitle>
-          <ContactInput placeholder="Your Email" name="from_email" />
-          <ContactInput placeholder="Your Name" name="from_name" />
-          <ContactInput placeholder="Subject" name="subject" />
-          <ContactInputMessage placeholder="Message" rows="4" name="message" />
-          <ContactButton type="submit" value="Send" />
+          <ContactTitle>Send a Message 🚀</ContactTitle>
+          <ContactInput placeholder="Your Email" name="from_email" type="email" required />
+          <ContactInput placeholder="Your Name" name="from_name" required />
+          <ContactInput placeholder="Subject" name="subject" required />
+          <ContactInputMessage placeholder="Message..." rows="4" name="message" required />
+          <ContactButton type="submit" value="Send Message" />
         </ContactForm>
         <Snackbar
           open={open}
           autoHideDuration={6000}
           onClose={() => setOpen(false)}
-          message="Email sent successfully!"
-          severity="success"
+          message={snackbarMessage}
         />
       </Wrapper>
     </Container>
