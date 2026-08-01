@@ -17,7 +17,7 @@ import HeroImg from "../../images/HeroImg.png";
 import Typewriter from "typewriter-effect";
 import { Bio } from "../../data/constants";
 import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope } from "react-icons/fa";
-import styled, { useTheme } from "styled-components";
+import styled from "styled-components";
 
 const StatsContainer = styled.div`
   display: flex;
@@ -113,8 +113,6 @@ const SecondaryButton = styled.a`
 `;
 
 const HeroSection = () => {
-  const theme = useTheme();
-
   return (
     <div id="about">
       <HeroContainer>

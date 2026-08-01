@@ -8,8 +8,6 @@ import toc from "../images/toc.png"
 import school from "../images/school.png";
 import College from "../images/College.png";
 import Resumae from "../images/resume.pdf";
-import SimonImage from "../images/Simonimage.png";
-import testimonial from "../images/testimonial.png";
 
 export const Bio = {
   name: "Saurabh Yadav",
