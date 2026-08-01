@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/Portfolio-/static/css/main.c55bdca2.css",
+    "main.js": "/Portfolio-/static/js/main.2e4ac964.js",
+    "static/js/453.3f1fb51b.chunk.js": "/Portfolio-/static/js/453.3f1fb51b.chunk.js",
+    "static/media/toc.png": "/Portfolio-/static/media/toc.2f24a0208cbb891f9ff8.png",
+    "static/media/HeroImg.png": "/Portfolio-/static/media/HeroImg.749797cbfbfb93d893f4.png",
+    "static/media/RazorPay.png": "/Portfolio-/static/media/RazorPay.0ea4ee025b2ca7ae3177.png",
+    "static/media/College.png": "/Portfolio-/static/media/College.288d636bcba876410196.png",
+    "static/media/CourseApp.png": "/Portfolio-/static/media/CourseApp.a7af626d2a48a8b02820.png",
+    "static/media/school.png": "/Portfolio-/static/media/school.4cbcaa8a4c6f5e40c1aa.png",
+    "static/media/testimonial.png": "/Portfolio-/static/media/testimonial.d93b22f6a5c741e803e0.png",
+    "static/media/aterlier.webp": "/Portfolio-/static/media/aterlier.efbcd0a75d0927c9e9b0.webp",
+    "static/media/resume.pdf": "/Portfolio-/static/media/resume.f4d038d6714af2b2edfb.pdf",
+    "static/media/neoImage.webp": "/Portfolio-/static/media/neoImage.7f46bf0399169b953a40.webp",
+    "static/media/weather.jpg": "/Portfolio-/static/media/weather.7395581197578a887992.jpg",
+    "static/media/CHITCHAT.png": "/Portfolio-/static/media/CHITCHAT.9e956d7e9aa5e9d05ff7.png",
+    "static/media/Simonimage.png": "/Portfolio-/static/media/Simonimage.ea76416cde261149514a.png",
+    "index.html": "/Portfolio-/index.html",
+    "main.c55bdca2.css.map": "/Portfolio-/static/css/main.c55bdca2.css.map",
+    "main.2e4ac964.js.map": "/Portfolio-/static/js/main.2e4ac964.js.map",
+    "453.3f1fb51b.chunk.js.map": "/Portfolio-/static/js/453.3f1fb51b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c55bdca2.css",
+    "static/js/main.2e4ac964.js"
+  ]
+}
