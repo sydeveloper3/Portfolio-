@@ -330,7 +330,7 @@ export const projects = [
     title: "ChitChat – Real-Time Messaging Platform",
     date: "Jan 2024 - Dec 2023",
     description:
-      "A feature-rich real-time messaging application engineered with the MERN stack and bi-directional WebSockets (Socket.IO). Features user authentication with Bcrypt password hashing, Google OAuth via Firebase, custom avatar customization, persistent message search in MongoDB Atlas, and online presence tracking.",
+      "A real-time one-to-one chat app built with the MERN stack and Socket.IO. Passwords are hashed with bcrypt, REST routes and socket connections are protected with JWT, messages are stored in MongoDB, and users can pick an avatar.",
     image: CHITCHAT,
     tags: [
       "React.js",
@@ -338,7 +338,7 @@ export const projects = [
       "Node.js",
       "Express.js",
       "MongoDB Atlas",
-      "Firebase Auth",
+      "JWT Auth",
       "Tailwind CSS",
     ],
     category: "fullstack",
