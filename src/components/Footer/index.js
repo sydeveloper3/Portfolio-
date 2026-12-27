@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import TwitterIcon from '@mui/icons-material/Twitter';
+import XIcon from '@mui/icons-material/X';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import InstagramIcon from '@mui/icons-material/Instagram';
 import GitHubIcon from '@mui/icons-material/GitHub';
@@ -100,7 +100,7 @@ function Footer() {
         <SocialMediaIcons>
           <SocialMediaIcon href={Bio.github} target="_blank" title="GitHub"><GitHubIcon /></SocialMediaIcon>
           <SocialMediaIcon href={Bio.linkedin} target="_blank" title="LinkedIn"><LinkedInIcon /></SocialMediaIcon>
-          <SocialMediaIcon href={Bio.twitter} target="_blank" title="Twitter"><TwitterIcon /></SocialMediaIcon>
+          <SocialMediaIcon href={Bio.twitter} target="_blank" title="X"><XIcon /></SocialMediaIcon>
           <SocialMediaIcon href={Bio.insta} target="_blank" title="Instagram"><InstagramIcon /></SocialMediaIcon>
         </SocialMediaIcons>
         <Copyright>
