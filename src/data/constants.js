@@ -30,7 +30,7 @@ export const Bio = {
 };
 
 // Web3Forms access key. It is safe to be public: it can only send mail to my own inbox.
-export const contactFormKey = "";
+export const contactFormKey = "36b74693-1542-4c19-8377-e5a749eb24b3";
 
 export const skills = [
   {
