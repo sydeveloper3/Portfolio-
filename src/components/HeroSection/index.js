@@ -165,7 +165,7 @@ const HeroSection = () => {
 
             <StatsContainer>
               <StatItem>
-                <StatNumber>3</StatNumber>
+                <StatNumber>3+</StatNumber>
                 <StatLabel>Years of Hands-on Experience</StatLabel>
               </StatItem>
               <StatItem>
