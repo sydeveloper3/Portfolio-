@@ -25,7 +25,7 @@ export const Bio = {
   github: "https://github.com/sydeveloper3",
   resume: Resumae,
   linkedin: "https://www.linkedin.com/in/sydeveloper03",
-  twitter: "https://twitter.com/sydeveloper32",
+  twitter: "https://x.com/sydeveloper007",
   insta: "https://www.instagram.com/saurabh.gaur.9634/",
 };
 

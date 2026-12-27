@@ -16,7 +16,8 @@ import {
 import HeroImg from "../../images/HeroImg.png";
 import Typewriter from "typewriter-effect";
 import { Bio } from "../../data/constants";
-import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import styled from "styled-components";
 
 const StatsContainer = styled.div`
@@ -154,8 +155,8 @@ const HeroSection = () => {
               <SocialIcon href={Bio.linkedin} target="_blank" title="LinkedIn">
                 <FaLinkedin />
               </SocialIcon>
-              <SocialIcon href={Bio.twitter} target="_blank" title="Twitter">
-                <FaTwitter />
+              <SocialIcon href={Bio.twitter} target="_blank" title="X">
+                <FaXTwitter />
               </SocialIcon>
               <SocialIcon href="#contact" title="Email Contact">
                 <FaEnvelope />
