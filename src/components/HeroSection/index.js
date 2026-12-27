@@ -164,16 +164,8 @@ const HeroSection = () => {
 
             <StatsContainer>
               <StatItem>
-                <StatNumber>500K+</StatNumber>
-                <StatLabel>Daily API Requests Handled</StatLabel>
-              </StatItem>
-              <StatItem>
-                <StatNumber>~40%</StatNumber>
-                <StatLabel>MongoDB Query Time Cut</StatLabel>
-              </StatItem>
-              <StatItem>
-                <StatNumber>10+</StatNumber>
-                <StatLabel>Production Features Shipped</StatLabel>
+                <StatNumber>3</StatNumber>
+                <StatLabel>Years of Hands-on Experience</StatLabel>
               </StatItem>
               <StatItem>
                 <StatNumber>7.7</StatNumber>

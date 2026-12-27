@@ -18,7 +18,7 @@ export const Bio = {
     "MERN Stack Architect",
   ],
   description:
-    "Full Stack Developer with 3+ years of production experience (plus prior internship training) building high-scale RESTful APIs handling ~500K+ daily requests, Redis caching architectures, payment gateway integrations (Authorize.net, Stripe), and enterprise auth systems (SAML SSO, OAuth 2.0, JWT). Proven track record of reducing query latency by 40%–60% and delivering end-to-end features in production environments.",
+    "Backend-focused Full Stack Developer with 3 years of hands-on experience. I design and build REST APIs and backend services with Node.js, Express, TypeScript, MongoDB and Redis, including payment integrations (Authorize.net, Stripe), SAML and OAuth SSO, real-time systems with Socket.IO and RAG document ingestion. I build React.js and Vue.js frontends and ship features end-to-end.",
   email: "sydeveloper007@gmail.com",
   phone: "+91 8303255703",
   location: "Ghaziabad, UP, India",
@@ -184,7 +184,7 @@ export const experiences = [
     role: "Full Stack Developer",
     company: "Huulke Technologies India Pvt Ltd.",
     date: "July 2024 – Present",
-    desc: "Architected and maintained RESTful APIs handling ~500K+ daily requests; applied MongoDB compound indexing and query projection to cut average query time by ~40%. Maintained and enhanced the production New Estate Only platform, adding a dynamic reporting system with runtime PDF exports and server-side caching. Implemented 2FA authentication (otplib TOTP, QR enrollment, recovery codes) and web-push notifications on HMan platform. Architected multi-language (i18n) localization on Enjoy Me (Vue.js + Node.js APIs consumed by iOS & Android apps). Mentored junior developers and resolved production bugs.",
+    desc: "Lead backend work on a large-scale real-estate platform: MLS data ingestion, payments, SSO and SEO rendering for public property pages. Own features end-to-end, from API design and database schema to third-party integrations and production release through CI/CD pipelines. Built real-time systems with Socket.IO (live GPS tracking, multi-role chat, live notifications) for web, iOS and Android apps. Review code and guide junior developers.",
     skills: [
       "Node.js",
       "MongoDB Indexing",
@@ -197,23 +197,6 @@ export const experiences = [
       "PDF Creator Node",
       "Redis Caching",
       "System Architecture",
-    ],
-  },
-  {
-    id: 1,
-    img: "https://cdn-icons-png.flaticon.com/512/1087/1087815.png",
-    role: "Full Stack Developer",
-    company: "Svaak Software Technologies Pvt. Ltd.",
-    date: "Dec 2023 – July 2024",
-    desc: "Engineered production-ready full-stack features across Node.js backend services and React.js frontend interfaces from requirement analysis through QA and deployment. Designed and implemented secure RESTful APIs with input validation, JWT authentication, and Role-Based Access Control (RBAC), reducing auth-related security bugs by ~25%.",
-    skills: [
-      "Node.js",
-      "React.js",
-      "Express.js",
-      "JWT Auth",
-      "RBAC",
-      "MongoDB",
-      "RESTful APIs",
     ],
   },
   {
@@ -261,7 +244,7 @@ export const projects = [
     title: "New Estate Only (NEO) – High-Scale Real Estate & Data Platform (Huulke Tech)",
     date: "Production Live Project",
     description:
-      "Architected and scaled RESTful APIs for a high-traffic property web platform handling 500K+ daily requests, cutting response latency by ~60% with MongoDB compound indexing, memoization, and Redis cache layers. Maintained and enhanced the platform's legacy UI into a dynamic reporting engine with runtime Node.js PDF exports and server-side buffer caching. Integrated Authorize.net recurring payments (ARB, webhooks) for ~1K+ subscribers, SAML SSO/OAuth 2.0 via Passport.js, a 500MB+ streaming XML MLS feed pipeline (SAX parser/xml2js), Prerender.io SSR for 100K+ listings, and automated cron background jobs.",
+      "Improved API response times by redesigning MongoDB indexes, optimising slow queries and caching hot data in Redis. Built a streaming XML pipeline (SAX parser, xml2js) that processes large MLS property feeds without loading whole files into memory. Integrated Authorize.net transactions, webhook verification and ARB autopay, unified SAML SSO, OAuth 2.0 and MLS login with Passport.js, and configured Prerender.io so search engines can index listing pages.",
     image: neoImage,
     tags: [
       "Node.js",
@@ -298,7 +281,7 @@ export const projects = [
     ],
     category: "fullstack",
     github: null,
-    webapp: "https://stagingadminapp.italialuxury.it/login",
+    webapp: "",
   },
   {
     id: 102,
@@ -347,7 +330,7 @@ export const projects = [
     title: "ChitChat – Real-Time Messaging Platform",
     date: "Jan 2024 - Dec 2023",
     description:
-      "A feature-rich real-time messaging application engineered with the MERN stack and bi-directional WebSockets (Socket.IO). Features user authentication with Bcrypt password hashing, Google OAuth via Firebase, custom avatar customization, persistent message search in MongoDB Atlas, and online presence tracking.",
+      "A real-time one-to-one chat app built with the MERN stack and Socket.IO. Passwords are hashed with bcrypt, REST routes and socket connections are protected with JWT, messages are stored in MongoDB, and users can pick an avatar.",
     image: CHITCHAT,
     tags: [
       "React.js",
@@ -355,7 +338,7 @@ export const projects = [
       "Node.js",
       "Express.js",
       "MongoDB Atlas",
-      "Firebase Auth",
+      "JWT Auth",
       "Tailwind CSS",
     ],
     category: "fullstack",
@@ -403,5 +386,5 @@ export const projects = [
 export const TimeLineData = [
   { year: 2022, text: "Enrolled in MCA at R.D Engineering College" },
   { year: 2023, text: "Interned at J Spider & Built Production Full Stack Projects" },
-  { year: 2024, text: "Full Stack Developer at Svaak Software & Huulke Technologies" },
+  { year: 2024, text: "Full Stack Developer at Huulke Technologies" },
 ];
