@@ -29,6 +29,9 @@ export const Bio = {
   insta: "https://www.instagram.com/saurabh.gaur.9634/",
 };
 
+// Web3Forms access key. It is safe to be public: it can only send mail to my own inbox.
+export const contactFormKey = "36b74693-1542-4c19-8377-e5a749eb24b3";
+
 export const skills = [
   {
     title: "Frontend Development",

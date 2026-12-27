@@ -1,8 +1,8 @@
 import React from "react";
 import styled from "styled-components";
 import { useRef } from "react";
-import emailjs from "@emailjs/browser";
 import { Snackbar } from "@mui/material";
+import { Bio, contactFormKey } from "../../data/constants";
 
 const Container = styled.div`
   display: flex;
@@ -135,45 +135,29 @@ const ContactButton = styled.input`
 
 const Contact = () => {
   const [open, setOpen] = React.useState(false);
-  const [snackbarMessage, setSnackbarMessage] = React.useState("Message sent successfully!");
+  const [sending, setSending] = React.useState(false);
+  const [snackbarMessage, setSnackbarMessage] = React.useState("");
   const form = useRef();
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    
-    // Attempt EmailJS send if service configured, or trigger mailto fallback
-    emailjs
-      .sendForm(
-        "service_portfolio", // Replace with your EmailJS Service ID
-        "template_portfolio", // Replace with your EmailJS Template ID
-        form.current,
-        "YOUR_PUBLIC_KEY" // Replace with your EmailJS Public Key
-      )
-      .then(
-        () => {
-          setSnackbarMessage("Message sent successfully! I will reply to your email soon.");
-          setOpen(true);
-          form.current.reset();
-        },
-        (error) => {
-          // Fallback to mailto link if EmailJS keys are not configured yet
-          const formData = new FormData(form.current);
-          const email = formData.get("from_email");
-          const name = formData.get("from_name");
-          const subject = formData.get("subject");
-          const message = formData.get("message");
-          
-          window.location.href = `mailto:sydeveloper007@gmail.com?subject=${encodeURIComponent(
-            subject || "Portfolio Inquiry from " + name
-          )}&body=${encodeURIComponent(
-            `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
-          )}`;
-
-          setSnackbarMessage("Opening your email client to send message to sydeveloper007@gmail.com!");
-          setOpen(true);
-          form.current.reset();
-        }
-      );
+    setSending(true);
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form.current),
+      });
+      const result = await response.json();
+      if (!result.success) throw new Error(result.message);
+      setSnackbarMessage("Message sent. I will reply to your email soon.");
+      form.current.reset();
+    } catch (error) {
+      // The text stays in the form, so the visitor does not lose it.
+      setSnackbarMessage(`Message not sent. Please email me at ${Bio.email}.`);
+    }
+    setSending(false);
+    setOpen(true);
   };
 
   return (
@@ -185,11 +169,14 @@ const Contact = () => {
         </Desc>
         <ContactForm ref={form} onSubmit={handleSubmit}>
           <ContactTitle>Send a Message 🚀</ContactTitle>
-          <ContactInput placeholder="Your Email" name="from_email" type="email" required />
-          <ContactInput placeholder="Your Name" name="from_name" required />
+          <input type="hidden" name="access_key" value={contactFormKey} />
+          {/* Hidden from people. Bots tick it, and Web3Forms drops those messages. */}
+          <input type="checkbox" name="botcheck" style={{ display: "none" }} tabIndex="-1" />
+          <ContactInput placeholder="Your Email" name="email" type="email" required />
+          <ContactInput placeholder="Your Name" name="name" required />
           <ContactInput placeholder="Subject" name="subject" required />
           <ContactInputMessage placeholder="Message..." rows="4" name="message" required />
-          <ContactButton type="submit" value="Send Message" />
+          <ContactButton type="submit" value={sending ? "Sending..." : "Send Message"} disabled={sending} />
         </ContactForm>
         <Snackbar
           open={open}
