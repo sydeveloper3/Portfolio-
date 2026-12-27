@@ -18,7 +18,7 @@ export const Bio = {
     "MERN Stack Architect",
   ],
   description:
-    "Backend-focused Full Stack Developer with 3 years of hands-on experience. I design and build REST APIs and backend services with Node.js, Express, TypeScript, MongoDB and Redis, including payment integrations (Authorize.net, Stripe), SAML and OAuth SSO, real-time systems with Socket.IO and RAG document ingestion. I build React.js and Vue.js frontends and ship features end-to-end.",
+    "Backend-focused Full Stack Developer with 3+ years of hands-on experience. I design and build REST APIs and backend services with Node.js, Express, TypeScript, MongoDB and Redis, including payment integrations (Authorize.net, Stripe), SAML and OAuth SSO, real-time systems with Socket.IO, and RAG ingestion with AWS SQS and Lambda. I build React.js and Vue.js frontends and ship features end-to-end.",
   email: "sydeveloper007@gmail.com",
   phone: "+91 8303255703",
   location: "Ghaziabad, UP, India",
@@ -187,7 +187,7 @@ export const experiences = [
     role: "Full Stack Developer",
     company: "Huulke Technologies India Pvt Ltd.",
     date: "July 2024 – Present",
-    desc: "Lead backend work on a large-scale real-estate platform: MLS data ingestion, payments, SSO and SEO rendering for public property pages. Own features end-to-end, from API design and database schema to third-party integrations and production release through CI/CD pipelines. Built real-time systems with Socket.IO (live GPS tracking, multi-role chat, live notifications) for web, iOS and Android apps. Review code and guide junior developers.",
+    desc: "Lead backend work on a large-scale real-estate platform: MLS data ingestion, payments, SSO and SEO rendering for public property pages. Own features end-to-end, from API design and database schema to third-party integrations and production release through CI/CD pipelines. Built real-time systems with Socket.IO (live GPS tracking, multi-role chat, live notifications) for web, iOS and Android apps. On SophiAI, worked on the RAG file pipeline, where AWS SQS triggers a Lambda that creates embeddings, and built Markdown ingestion with a structure-aware chunker that preserves headings, tables and code blocks. Review code and guide junior developers.",
     skills: [
       "Node.js",
       "MongoDB Indexing",
@@ -199,7 +199,9 @@ export const experiences = [
       "RESTful APIs",
       "PDF Creator Node",
       "Redis Caching",
-      "System Architecture",
+      "AWS SQS & Lambda",
+      "RAG Ingestion",
+      "CI/CD Pipelines",
     ],
   },
   {
