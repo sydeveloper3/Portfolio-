@@ -271,13 +271,13 @@ export const projects = [
     title: "New Estate Only (NEO) – High-Scale Real Estate & Data Platform (Huulke Tech)",
     date: "Production Live Project",
     description:
-      "Improved API response times by redesigning MongoDB indexes, optimising slow queries and caching hot data in Redis. Built a streaming XML pipeline (SAX parser, xml2js) that processes large MLS property feeds without loading whole files into memory. Integrated Authorize.net transactions, webhook verification and ARB autopay, unified SAML SSO, OAuth 2.0 and MLS login with Passport.js, and configured Prerender.io so search engines can index listing pages.",
+      "Built the admin panel and public website interfaces with React.js and Material UI. Improved API response times by redesigning MongoDB indexes, optimising slow queries and caching hot data in Redis. Built a streaming XML pipeline (SAX parser, xml2js) that processes large MLS property feeds without loading whole files into memory. Integrated Authorize.net transactions, webhook verification and ARB autopay, unified SAML SSO, OAuth 2.0 and MLS login with Passport.js, and configured Prerender.io so search engines can index listing pages.",
     image: neoImage,
     tags: [
+      "React.js",
       "Node.js",
       "Hapi.js",
       "MongoDB Indexing",
-      "AngularJS",
       "Redis Caching",
       "PDF Creator Node",
       "Authorize.net ARB",
