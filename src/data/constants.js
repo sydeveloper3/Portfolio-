@@ -250,7 +250,7 @@ export const projects = [
     title: "SophiAI – AI Chatbot Platform with RAG (Huulke Tech)",
     date: "Company Project",
     description:
-      "A platform where businesses manage AI chatbots that answer from their own documents. Built structure-aware Markdown chunking for the RAG pipeline that keeps headings, tables and code together (9 of 10 internal test questions correct). Worked on the document ingestion flow, where files are stored in S3, queued in SQS and turned into vector embeddings by Lambda, with a dead-letter queue so failed documents can be retried. Developed a superadmin dashboard that tracks AI provider spending, with scheduled syncs, retries, month-end forecasts and failure alerts.",
+      "A platform where businesses manage AI chatbots that answer from their own documents. Built structure-aware Markdown chunking for the RAG pipeline that keeps headings, tables and code together (9 of 10 internal test questions correct). Worked on the document ingestion flow, where files are stored in S3, queued in SQS and turned into vector embeddings by Lambda, with a dead-letter queue so failed documents can be retried. Designed the backup and recovery plan for customer documents with S3 Versioning and AWS Backup point-in-time recovery, after comparing cost, security and recovery targets. Developed a superadmin dashboard that tracks AI provider spending, with scheduled syncs, retries, month-end forecasts and failure alerts.",
     image: sophiai,
     tags: [
       "RAG",
@@ -259,7 +259,8 @@ export const projects = [
       "OpenAI",
       "Vue.js",
       "MongoDB",
-      "AWS S3",
+      "AWS S3 & Backup",
+      "Docker",
     ],
     category: "fullstack",
     github: null, // Private company repo
