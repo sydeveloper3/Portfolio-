@@ -5,6 +5,7 @@ import weather from "../images/weather.jpg";
 import neoImage from "../images/neoImage.webp"
 import aterlier from "../images/aterlier.webp"
 import toc from "../images/toc.png"
+import sophiai from "../images/sophiai.webp";
 import school from "../images/school.png";
 import College from "../images/College.png";
 import Resumae from "../images/resume.pdf";
@@ -76,10 +77,6 @@ export const skills = [
       {
         name: "Node.js",
         image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
-      },
-      {
-        name: "Hapi.js",
-        image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain-wordmark.svg",
       },
       {
         name: "Express.js",
@@ -245,17 +242,38 @@ export const education = [
 
 export const projects = [
   {
+    id: 101,
+    title: "SophiAI – AI Chatbot Platform with RAG (Huulke Tech)",
+    date: "Company Project",
+    description:
+      "A platform where businesses manage AI chatbots that answer from their own documents. Built structure-aware Markdown chunking for the RAG pipeline that keeps headings, tables and code together (9 of 10 internal test questions correct). Worked on the document ingestion flow, where files are stored in S3, queued in SQS and turned into vector embeddings by Lambda, with a dead-letter queue so failed documents can be retried. Designed the backup and recovery plan for customer documents with S3 Versioning and AWS Backup point-in-time recovery, after comparing cost, security and recovery targets. Developed a superadmin dashboard that tracks AI provider spending, with scheduled syncs, retries, month-end forecasts and failure alerts.",
+    image: sophiai,
+    tags: [
+      "RAG",
+      "AWS SQS & Lambda",
+      "Node.js",
+      "OpenAI",
+      "Vue.js",
+      "MongoDB",
+      "AWS S3 & Backup",
+      "Docker",
+    ],
+    category: "fullstack",
+    github: null, // Private company repo
+    webapp: "",
+  },
+  {
     id: 98,
     title: "New Estate Only (NEO) – High-Scale Real Estate & Data Platform (Huulke Tech)",
     date: "Production Live Project",
     description:
-      "Improved API response times by redesigning MongoDB indexes, optimising slow queries and caching hot data in Redis. Built a streaming XML pipeline (SAX parser, xml2js) that processes large MLS property feeds without loading whole files into memory. Integrated Authorize.net transactions, webhook verification and ARB autopay, unified SAML SSO, OAuth 2.0 and MLS login with Passport.js, and configured Prerender.io so search engines can index listing pages.",
+      "Built the admin panel and public website interfaces with React.js and Material UI. Improved API response times by redesigning MongoDB indexes, optimising slow queries and caching hot data in Redis. Built a streaming XML pipeline (SAX parser, xml2js) that processes large MLS property feeds without loading whole files into memory. Integrated Authorize.net transactions, webhook verification and ARB autopay, unified SAML SSO, OAuth 2.0 and MLS login with Passport.js, and configured Prerender.io so search engines can index listing pages.",
     image: neoImage,
     tags: [
+      "React.js",
       "Node.js",
-      "Hapi.js",
+      "Express.js",
       "MongoDB Indexing",
-      "AngularJS",
       "Redis Caching",
       "PDF Creator Node",
       "Authorize.net ARB",
