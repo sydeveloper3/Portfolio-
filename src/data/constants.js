@@ -79,10 +79,6 @@ export const skills = [
         image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
       },
       {
-        name: "Hapi.js",
-        image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain-wordmark.svg",
-      },
-      {
         name: "Express.js",
         image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
       },
@@ -276,7 +272,7 @@ export const projects = [
     tags: [
       "React.js",
       "Node.js",
-      "Hapi.js",
+      "Express.js",
       "MongoDB Indexing",
       "Redis Caching",
       "PDF Creator Node",
