@@ -5,7 +5,7 @@ import weather from "../images/weather.jpg";
 import neoImage from "../images/neoImage.webp"
 import aterlier from "../images/aterlier.webp"
 import toc from "../images/toc.png"
-import sophiai from "../images/sophiai.svg";
+import sophiai from "../images/sophiai.webp";
 import school from "../images/school.png";
 import College from "../images/College.png";
 import Resumae from "../images/resume.pdf";
